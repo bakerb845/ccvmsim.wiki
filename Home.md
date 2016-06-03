@@ -3,7 +3,8 @@ Welcome to the ccvmsim wiki!  The goal of this project is to quickly unpack the 
 To begin: start by reading the README.txt.  
 
 ---
-#Wishlist
+##Wishlist
 ---
 
 Add your feature requests here!
+
