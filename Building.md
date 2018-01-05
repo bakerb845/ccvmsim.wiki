@@ -1,5 +1,20 @@
 # Dependencies
 
+## Required
+Before compiling the following dependencies must be met
+1. CMake
+2. A valid C11 compiler
+3. A valid Fortran2003 compiler
+4. Intel's [Math Kernel Library](https://software.intel.com/en-us/mkl) which will be necessary to perform the interpolation.
+5. Intel's [Performance Primitives](https://software.intel.com/en-us/intel-ipp). 
+6. [HDF5](https://support.hdfgroup.org/HDF5/) for archiving outputs.  This will likely require [zlib](https://zlib.net/).  
+7. [IniParser](https://github.com/ndevilla/iniparser) for parsing initialization files.
+
+## Optional
+
+1. [visit_writer](https://github.com/certik/visit_writer) A light-weight utility for writing VTK files (an alternative to HDF5 + XDMF). 
+2. If the goal is to compute travel-times in the CVM model then one option would be to use [fteik](https://github.com/bakerb845/fteik).  This will in-turn require [MPI](https://www.open-mpi.org/).  
+
 # Configuring CMake
 
 I typically feed directly to CMake the requisite dependency information via a script.  One such example of building with the Intel compilers would be
