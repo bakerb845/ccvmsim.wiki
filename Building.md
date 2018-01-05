@@ -17,7 +17,7 @@ Before compiling the following dependencies must be met
 
 # Configuring CMake
 
-I typically feed directly to CMake the requisite dependency information via a script.  One such example of building with the Intel compilers would be
+I typically feed directly to CMake the requisite dependency information via a script.  One such example of building with the Intel compilers would be config\_intel.sh
 
     #!/bin/sh
     export CC=/opt/intel/bin/icc
@@ -43,4 +43,16 @@ I typically feed directly to CMake the requisite dependency information via a sc
     -DVISIT_INCLUDE_DIR=/home/bakerb25/C/VisIt \
     -DVISIT_LIBRARY=/home/bakerb25/C/VisIt/libvisit.a
 
+In the source root directory one can then configure by specifying
+
+    ./config_intel.sh
+
+And dealing with any errors.
+
 # Building
+
+After configuring CMake one can build the libraries by specifying
+
+    make
+
+in the root source directory.
